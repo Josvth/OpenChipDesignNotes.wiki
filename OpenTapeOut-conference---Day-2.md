@@ -79,3 +79,7 @@ Klayout didn't have the layer names, only the layer numbers
 13. Going to de-layer the chip
 14. Hydrofloric acid applied to the chip to de-layer
 15. Hoping to put under a scanning microscope.
+
+
+
+OPENTAPEOUT 100$ voucher for course -> https://www.zerotoasiccourse.com/
