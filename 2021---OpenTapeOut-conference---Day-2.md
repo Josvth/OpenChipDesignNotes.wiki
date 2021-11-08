@@ -1,8 +1,44 @@
 # Mohamed Kassem - Make open source chips work
 
 # Thomas Parry - Talking to satellites with open silicon
+Fully open source amateur radio satellite transciever.
+
+Targetteing QO-100 satellites:
+- 2.4 GHz (uplink)
+- 5.8 GHz
+- 10.2 GHz (downlink)
+
+Hetrodyne architecture with DVB-S2(X) encode/decode
+
+Components:
+- 10-Bit 100 Msps current steered dac
+-- Scrambler, digitally synthesized
+- IQ up-converter to L-band, single pole low pass filter
+- phased-locked loop, fractional-N with dithered noise shaping
+-- 4 stage differential ring oscillator, differential inverter (slightly more complicated) get your quadrature out for free
+-- Current mode logic for divider (two latches with interlocked), output is half frequency
+-- sigma-delta topology (MASH-III)
+-- output filter off chip
+- LC VCO, can't get much higher with a ring oscillator
+-- Colpitts topology, low phase noise.
+- RF Driver
+-- differential off chip, external bias
+- Bandgap Reference
+-- PTAT and CTAT 
+
+Used tools for HB and FEM simulation to realize the inductors:
+Asetech - Old Stanford PhD project - Github & Docker
+ 
+Contact:
+@yrrapt@gmail.com
+@yrrapt
+Thomas Parry
+
+
+
 
 # Pepijn de Vos - Analog IC design in the 21st century
+Xyce, KLoyout, Mosaic (<- Pepijn's work)
 
 # Jean-Paul Chaput - Coriolis, a FOSS RTL-to-GDSII toolchain
 
